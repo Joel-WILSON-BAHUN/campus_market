@@ -1,0 +1,6 @@
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "images/1.png"  # Chemin vers votre logo (1024x1024 recommandé)
+  adaptive_icon_background: "#FDB912"  # Couleur de fond pour Android (optionnel)
+  adaptive_icon_foreground: "images/1.png"  # Version simplifiée du logo (optionnel)

@@ -1,0 +1,5 @@
+flutter_native_splash:
+  color: "#F9F8F8"  # Couleur de fond
+  image: "images/1.png"  # Logo centré (au moins 512x512)
+  android: true
+  ios: true
